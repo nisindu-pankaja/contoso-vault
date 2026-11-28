@@ -3,6 +3,7 @@ ALPHABET_SIZE: int = 26
 message: str = input("Message: ")
 key: int = int(input("Key: "))
 
+
 ciphertext: str = ""
 for character in message:
     if "A" <= character <= "Z": #capital letters
